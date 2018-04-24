@@ -1,3 +1,5 @@
+<a href="https://cooltext.com"><img src="https://images.cooltext.com/5136302.png" width="564" height="123" alt="Memes " /></a>
+
 # Origen 
 
 El término meme de Internet se usa para describir una idea, concepto, situación, expresión y/o pensamiento, manifestado en cualquier tipo de medio virtual, cómic, vídeo, audio, textos, imágenes y todo tipo de construcción multimedia que se replica mediante internet de persona a persona hasta alcanzar una amplia difusión.
