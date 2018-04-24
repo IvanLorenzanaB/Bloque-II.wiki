@@ -17,3 +17,5 @@ Los memes de internet pueden mantenerse inmutables o evolucionar en el tiempo, b
 Un estudio de las características de los memes de internet alcanzó varias conclusiones sobre la propagación de los mismos: por ejemplo, que los memes «compiten» entre ellos por la atención del público, lo que resulta en un menor tiempo de vida, pero también pueden «colaborar», gracias a la creatividad de los usuarios de Internet, lo que contribuye a su difusión y permanencia.
 
 ![](https://afinde-production.s3.amazonaws.com/uploads/effc4e9b-da6c-40d2-9500-483171f9b646.png)
+
+[Regresar al menu](README.md)
