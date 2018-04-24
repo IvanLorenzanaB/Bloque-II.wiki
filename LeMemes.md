@@ -18,4 +18,4 @@ Un estudio de las características de los memes de internet alcanzó varias conc
 
 ![](https://afinde-production.s3.amazonaws.com/uploads/effc4e9b-da6c-40d2-9500-483171f9b646.png)
 
-[Regresar al menu](README.md)
+[Regresar al menu](https://github.com/IvanLorenzanaB/Bloque-II/blob/master/README.md)
